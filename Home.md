@@ -8,14 +8,14 @@ So, because of that, in 2020, the project was created for the preservation of th
 
 The original questions was from https://archive.org/details/smarty_questions_2019
 
-All of the questions was bitexact like the original.
+All of the questions was bit-exact like the original.
 
 The Smarty Pins editor is the program for modding Smarty Pins.
 
 **TODO:**
 
-* Reverse enginner the Smarty Pins code to actually make a clone of this game and for better functionality.
+* Reverse engineer the Smarty Pins code to actually make a clone of this game and for better functionality.
 
 * Making the documentation for this editor program.
 
-  
+* Unsaved changes appears when trying to save, etc, even-through the file was unchanged.
