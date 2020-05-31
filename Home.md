@@ -21,3 +21,5 @@ The Smarty Pins editor is the program for modding Smarty Pins.
 * Unsaved changes appears when trying to save, etc, even-through the file was unchanged.
 
 * Passing first argument as file
+
+* Slugs only uses lower cases, spaces and single apostrophe, characters other than that will be ignored.
