@@ -19,3 +19,5 @@ The Smarty Pins editor is the program for modding Smarty Pins.
 * Making the documentation for this editor program.
 
 * Unsaved changes appears when trying to save, etc, even-through the file was unchanged.
+
+* Passing first argument as file
