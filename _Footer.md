@@ -1,0 +1,1 @@
+The Smarty Pins Editor. (c) 2020 WS01
