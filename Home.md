@@ -18,10 +18,14 @@ The Smarty Pins editor is the program for modding Smarty Pins.
 
 * Making the documentation for this editor program.
 
-* Unsaved changes appears when trying to save, etc, even-through the file was unchanged.
+* Drag and drop support
 
-* Slugs only uses lower cases, spaces and single apostrophe, characters other than that will be ignored.
+
 
 **DONE:**
 
 * ~~Passing first argument as file~~
+
+* ~~Slugs only uses lower cases, spaces and single apostrophe, characters other than that will be ignored.~~
+
+* ~~Unsaved changes appears when trying to save, etc, even-through the file was unchanged.~~ Now fixed, slugs for all questions was updated after opening.
