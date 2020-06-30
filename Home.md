@@ -18,13 +18,13 @@ The Smarty Pins editor is the program for modding Smarty Pins.
 
 * Making the documentation for this editor program.
 
-* Drag and drop support
+* Drag and drop support to open inside the editor
 
 
 
 **DONE:**
 
-* ~~Passing first argument as file~~
+* ~~Passing first argument as file / Drag and drop support to the script file~~
 
 * ~~Slugs only uses lower cases, spaces and single apostrophe, characters other than that will be ignored.~~
 
